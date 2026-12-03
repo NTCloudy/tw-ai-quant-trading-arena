@@ -1,5 +1,44 @@
 [
   {
+    "syncedAt": "2026-12-03T07:30:01.730Z",
+    "latestTradingDate": "2026-12-03",
+    "marketDate": "2026-12-03",
+    "trigger": "schedule",
+    "runNumber": 51,
+    "etf0050Close": 99.2,
+    "tsmc2330Close": 2315,
+    "benchmark1MReturnPct": -1.39,
+    "champion30d": {
+      "traderId": "sigma-reversion",
+      "traderName": "Sigma 波段抄底型 AI",
+      "returnPct": -1.35,
+      "equity": 986534.02
+    },
+    "leader1M": {
+      "id": "sigma-reversion",
+      "nameZh": "Sigma 波段抄底型 AI",
+      "returnPct": -1.35,
+      "equity": 986534.02
+    },
+    "traders1M": {
+      "alpha-momentum": {
+        "returnPct": -1.98,
+        "equity": 980223.63,
+        "openPositions": []
+      },
+      "sigma-reversion": {
+        "returnPct": -1.35,
+        "equity": 986534.02,
+        "openPositions": []
+      },
+      "titan-multifactor": {
+        "returnPct": -1.88,
+        "equity": 981237.8,
+        "openPositions": []
+      }
+    }
+  },
+  {
     "syncedAt": "2026-12-02T02:40:38.954Z",
     "latestTradingDate": "2026-12-02",
     "marketDate": "2026-12-02",
