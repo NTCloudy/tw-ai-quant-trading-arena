@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance Real-Time & Historical OHLCV Feed",
-  "fetchedAt": "2026-12-07T08:44:57.726Z",
+  "fetchedAt": "2026-12-07T19:41:04.734Z",
   "assetsCount": 24,
   "symbols": {
     "1519": {
@@ -9,9 +9,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 512,
       "previousClose": 461.157,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -4359,15 +4359,6 @@
           "low": 544,
           "close": 550,
           "volume": 1675311
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 540,
-          "high": 540,
-          "low": 509,
-          "close": 512,
-          "volume": 1042702
         }
       ]
     },
@@ -4377,9 +4368,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 87.1,
       "previousClose": 43.5,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -8727,15 +8718,6 @@
           "low": 91,
           "close": 91.5,
           "volume": 92034314
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 89,
-          "high": 89.5,
-          "low": 84,
-          "close": 87.1,
-          "volume": 85600109
         }
       ]
     },
@@ -8745,9 +8727,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 1080,
       "previousClose": 399,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -13095,15 +13077,6 @@
           "low": 1190,
           "close": 1200,
           "volume": 24917139
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 1160,
-          "high": 1165,
-          "low": 1080,
-          "close": 1080,
-          "volume": 16668812
         }
       ]
     },
@@ -13113,9 +13086,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 214,
       "previousClose": 198,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -17463,15 +17436,6 @@
           "low": 223,
           "close": 223,
           "volume": 22632955
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 220,
-          "high": 220,
-          "low": 213,
-          "close": 214,
-          "volume": 31542318
         }
       ]
     },
@@ -17481,9 +17445,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 2140,
       "previousClose": 1065,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -21831,15 +21795,6 @@
           "low": 2255,
           "close": 2260,
           "volume": 26863958
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 2215,
-          "high": 2235,
-          "low": 2140,
-          "close": 2140,
-          "volume": 34371566
         }
       ]
     },
@@ -21849,9 +21804,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 116,
       "previousClose": 16.15,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -26199,15 +26154,6 @@
           "low": 115,
           "close": 118,
           "volume": 63287711
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 114.5,
-          "high": 116,
-          "low": 106.5,
-          "close": 116,
-          "volume": 55763579
         }
       ]
     },
@@ -26217,9 +26163,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 1455,
       "previousClose": 705,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -30567,15 +30513,6 @@
           "low": 1565,
           "close": 1565,
           "volume": 4962337
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 1530,
-          "high": 1545,
-          "low": 1410,
-          "close": 1455,
-          "volume": 4791807
         }
       ]
     },
@@ -30585,9 +30522,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 750,
       "previousClose": 598,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -34935,15 +34872,6 @@
           "low": 793,
           "close": 798,
           "volume": 2560010
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 764,
-          "high": 768,
-          "low": 722,
-          "close": 750,
-          "volume": 4470094
         }
       ]
     },
@@ -34953,9 +34881,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 692,
       "previousClose": 524,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -39303,15 +39231,6 @@
           "low": 694,
           "close": 696,
           "volume": 3147751
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 692,
-          "high": 701,
-          "low": 665,
-          "close": 692,
-          "volume": 2423442
         }
       ]
     },
@@ -39321,9 +39240,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 262,
       "previousClose": 297,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -43671,15 +43590,6 @@
           "low": 270,
           "close": 270,
           "volume": 7153347
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 262,
-          "high": 269.5,
-          "low": 260,
-          "close": 262,
-          "volume": 9893397
         }
       ]
     },
@@ -43689,9 +43599,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 334,
       "previousClose": 33.15,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -48039,15 +47949,6 @@
           "low": 356,
           "close": 358.5,
           "volume": 44295569
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 350,
-          "high": 352,
-          "low": 323.5,
-          "close": 334,
-          "volume": 40336567
         }
       ]
     },
@@ -48057,9 +47958,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 3725,
       "previousClose": 1305,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -52407,15 +52308,6 @@
           "low": 3850,
           "close": 3850,
           "volume": 10713820
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 3775,
-          "high": 3840,
-          "low": 3580,
-          "close": 3725,
-          "volume": 9756198
         }
       ]
     },
@@ -52425,9 +52317,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 260,
       "previousClose": 228,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -56775,15 +56667,6 @@
           "low": 264,
           "close": 266.5,
           "volume": 9789285
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 266.5,
-          "high": 266.5,
-          "low": 258.5,
-          "close": 260,
-          "volume": 7658660
         }
       ]
     },
@@ -56793,9 +56676,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 44.75,
       "previousClose": 45,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -61143,15 +61026,6 @@
           "low": 44.65,
           "close": 44.85,
           "volume": 26492700
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 44.75,
-          "high": 46.05,
-          "low": 44.6,
-          "close": 44.75,
-          "volume": 24749888
         }
       ]
     },
@@ -61161,9 +61035,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 125.5,
       "previousClose": 89.756,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -65511,15 +65385,6 @@
           "low": 130,
           "close": 130.5,
           "volume": 24622487
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 128.5,
-          "high": 129,
-          "low": 125.5,
-          "close": 125.5,
-          "volume": 17383300
         }
       ]
     },
@@ -65529,9 +65394,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 4105,
       "previousClose": 2485,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -69879,15 +69744,6 @@
           "low": 4420,
           "close": 4425,
           "volume": 1312751
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 4230,
-          "high": 4280,
-          "low": 4000,
-          "close": 4105,
-          "volume": 1577095
         }
       ]
     },
@@ -69897,9 +69753,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 2570,
       "previousClose": 711,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -74247,15 +74103,6 @@
           "low": 2850,
           "close": 2855,
           "volume": 2687457
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 2715,
-          "high": 2770,
-          "low": 2570,
-          "close": 2570,
-          "volume": 3004566
         }
       ]
     },
@@ -74265,9 +74112,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 710,
       "previousClose": 151.5,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -78615,15 +78462,6 @@
           "low": 780,
           "close": 788,
           "volume": 37489221
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 731,
-          "high": 745,
-          "low": 710,
-          "close": 710,
-          "volume": 13900783
         }
       ]
     },
@@ -78633,9 +78471,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 157,
       "previousClose": 119,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -82983,15 +82821,6 @@
           "low": 164,
           "close": 164,
           "volume": 16058340
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 160.5,
-          "high": 160.5,
-          "low": 154.5,
-          "close": 157,
-          "volume": 23979856
         }
       ]
     },
@@ -83001,9 +82830,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 6460,
       "previousClose": 1220,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -87351,15 +87180,6 @@
           "low": 6650,
           "close": 6730,
           "volume": 3605042
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 6355,
-          "high": 6690,
-          "low": 6090,
-          "close": 6460,
-          "volume": 2713387
         }
       ]
     },
@@ -87369,9 +87189,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 4085,
       "previousClose": 2560,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -91719,15 +91539,6 @@
           "low": 4190,
           "close": 4220,
           "volume": 5667726
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 4180,
-          "high": 4255,
-          "low": 3885,
-          "close": 4085,
-          "volume": 4678254
         }
       ]
     },
@@ -91737,9 +91548,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 1440,
       "previousClose": 807.967,
-      "barsCount": 484,
+      "barsCount": 483,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -96087,15 +95898,6 @@
           "low": 1540,
           "close": 1550,
           "volume": 4437138
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 1520,
-          "high": 1525,
-          "low": 1410,
-          "close": 1440,
-          "volume": 7215845
         }
       ]
     },
@@ -100472,7 +100274,7 @@
           "high": 94.15,
           "low": 91.65,
           "close": 91.65,
-          "volume": 216770822
+          "volume": 200905948
         }
       ]
     },
@@ -100482,9 +100284,9 @@
       "exchangeName": "TAI",
       "regularMarketPrice": 46.57,
       "previousClose": 37.3,
-      "barsCount": 485,
+      "barsCount": 484,
       "firstDate": "2024-12-09",
-      "lastDate": "2026-12-07",
+      "lastDate": "2026-12-04",
       "bars": [
         {
           "date": "2024-12-09",
@@ -104841,15 +104643,6 @@
           "low": 48.19,
           "close": 48.22,
           "volume": 26676784
-        },
-        {
-          "date": "2026-12-07",
-          "timestamp": 1796605200,
-          "open": 47.25,
-          "high": 47.25,
-          "low": 45.85,
-          "close": 46.57,
-          "volume": 66468664
         }
       ]
     }
