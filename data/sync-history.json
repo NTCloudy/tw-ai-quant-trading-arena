@@ -1,12 +1,12 @@
 [
   {
-    "syncedAt": "2026-12-07T19:41:04.734Z",
+    "syncedAt": "2026-12-08T18:33:40.561Z",
     "latestTradingDate": "2026-12-07",
     "marketDate": "2026-12-07",
     "trigger": "schedule",
-    "runNumber": 54,
-    "etf0050Close": 91.65,
-    "tsmc2330Close": 2140,
+    "runNumber": 55,
+    "etf0050Close": 91.3,
+    "tsmc2330Close": 2130,
     "benchmark1MReturnPct": -0.92,
     "champion30d": {
       "traderId": "alpha-momentum",
