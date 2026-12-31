@@ -1,10 +1,10 @@
 [
   {
-    "syncedAt": "2026-12-31T11:25:02.266Z",
+    "syncedAt": "2026-12-31T14:36:46.501Z",
     "latestTradingDate": "2026-12-31",
     "marketDate": "2026-12-31",
-    "trigger": "workflow_dispatch",
-    "runNumber": 75,
+    "trigger": "schedule",
+    "runNumber": 76,
     "etf0050Close": 90.9,
     "tsmc2330Close": 2150,
     "benchmark1MReturnPct": -7.15,
