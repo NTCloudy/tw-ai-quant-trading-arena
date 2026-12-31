@@ -1,5 +1,48 @@
 [
   {
+    "syncedAt": "2026-12-31T11:25:02.266Z",
+    "latestTradingDate": "2026-12-31",
+    "marketDate": "2026-12-31",
+    "trigger": "workflow_dispatch",
+    "runNumber": 75,
+    "etf0050Close": 90.9,
+    "tsmc2330Close": 2150,
+    "benchmark1MReturnPct": -7.15,
+    "champion30d": {
+      "traderId": "alpha-momentum",
+      "traderName": "Alpha 動能突破型 AI",
+      "returnPct": 0.8,
+      "equity": 1008019.27
+    },
+    "leader1M": {
+      "id": "alpha-momentum",
+      "nameZh": "Alpha 動能突破型 AI",
+      "returnPct": 0.8,
+      "equity": 1008019.27
+    },
+    "traders1M": {
+      "alpha-momentum": {
+        "returnPct": 0.8,
+        "equity": 1008019.27,
+        "openPositions": [
+          "2603"
+        ]
+      },
+      "sigma-reversion": {
+        "returnPct": 0,
+        "equity": 1000000,
+        "openPositions": []
+      },
+      "titan-multifactor": {
+        "returnPct": 0.6,
+        "equity": 1005963.91,
+        "openPositions": [
+          "2603"
+        ]
+      }
+    }
+  },
+  {
     "syncedAt": "2026-12-24T13:57:29.212Z",
     "latestTradingDate": "2026-12-24",
     "marketDate": "2026-12-24",
